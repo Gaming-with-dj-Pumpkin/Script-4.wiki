@@ -233,7 +233,7 @@ Note: It is recommended to use descriptive names in order to create understandab
 `// OK, but not so easy to understand what m actually is`
 `int m = 60;`
 
-The general rules for naming variables are:
+# The general rules for naming variables are:
 
 `Names can contain letters, digits, underscores, and dollar signs`
 `Names must begin with a letter`
@@ -242,3 +242,181 @@ The general rules for naming variables are:
 `Names are case sensitive ("myVar" and "myvar" are different variables)`
 `Reserved words (like Java keywords, such as int or boolean) cannot be used as names`
 
+
+# Java Data Types
+
+As explained in the previous chapter, a [variable](https://www.w3schools.com/java/java_variables.asp) in Java must be a specified data type:
+
+`int myNum = 5;               // Integer (whole number)`
+`float myFloatNum = 5.99f;    // Floating point number`
+`char myLetter = 'D';         // Character`
+`boolean myBool = true;       // Boolean`
+`String myText = "Hello";     // String`
+
+
+Data types are divided into two groups:
+
+Primitive data types - includes byte, short, int, long, float, double, boolean and char
+Non-primitive data types - such as [String](https://www.w3schools.com/java/java_strings.asp), [Arrays](https://www.w3schools.com/java/java_arrays.asp) and [Classes](https://www.w3schools.com/java/java_classes.asp) (you will learn more about these in a later chapter)
+
+
+
+# Java Numbers
+
+# Numbers
+
+Primitive number types are divided into two groups:
+
+Integer types stores whole numbers, positive or negative (such as 123 or -456), without decimals. Valid types are byte, short, int and long. Which type you should use, depends on the numeric value.
+
+Floating point types represents numbers with a fractional part, containing one or more decimals. There are two types: `float and double`.
+
+
+Even though there are many numeric types in Java, the most used for numbers are int (for whole numbers) and double (for floating point numbers). However, we will describe them all as you continue to read.
+
+# Integer Types
+
+Byte
+
+The byte data type can store whole numbers from -128 to 127. This can be used instead of int or other integer types to save memory when you are certain that the value will be within -128 and 127:
+
+`byte myNum = 100;`
+`System.out.println(myNum);`
+
+# Short
+The short data type can store whole numbers from -32768 to 32767:
+
+`short myNum = 5000;`
+`System.out.println(myNum);`
+
+
+# Int
+The int data type can store whole numbers from -2147483648 to 2147483647. In general, and in our tutorial, the int data type is the preferred data type when we create variables with a numeric value.
+
+`int myNum = 100000;`
+`System.out.println(myNum);`
+
+# Long
+The long data type can store whole numbers from -9223372036854775808 to 9223372036854775807. This is used when int is not large enough to store the value. Note that you should end the value with an "L":
+
+`long myNum = 15000000000L;`
+`System.out.println(myNum);`
+
+# Floating Point Types
+You should use a floating point type whenever you need a number with a decimal, such as 9.99 or 3.14515.
+
+The **_float_** and _**double **_data types can store fractional numbers. Note that you should end the value with an "f" for floats and "d" for doubles:
+
+# Float Example
+`float myNum = 5.75f;`
+`System.out.println(myNum);`
+
+# double example
+
+`double myNum = 19.99d;`
+`System.out.println(myNum);`
+
+
+**Note**
+Use float or double?
+
+The precision of a floating point value indicates how many digits the value can have after the decimal point. The precision of float is only six or seven decimal digits, while double variables have a precision of about 15 digits. Therefore it is safer to use double for most calculations.
+
+# Scientific Numbers
+A floating point number can also be a scientific number with an "e" to indicate the power of 10:
+
+`float f1 = 35e3f;`
+`double d1 = 12E4d;`
+`System.out.println(f1);`
+`System.out.println(d1);`
+
+# Java Boolean Data Types
+
+# Boolean Types
+Very often in programming, you will need a data type that can only have one of two values, like:
+
+YES / NO
+ON / OFF
+TRUE / FALSE
+For this, Java has a boolean data type, which can only take the values true or false:
+
+
+
+`boolean isJavaFun = true;`
+`boolean isFishTasty = false;`
+`System.out.println(isJavaFun);     // Outputs true`
+`System.out.println(isFishTasty);   // Outputs false`
+
+
+# Java Characters
+
+Characters
+The char data type is used to store a single character. The character must be surrounded by single quotes, like 'A' or 'c':
+
+`char myGrade = 'B';`
+`System.out.println(myGrade);`
+
+Alternatively, if you are familiar with ASCII values, you can use those to display certain characters:
+
+`char myVar1 = 65, myVar2 = 66, myVar3 = 67;`
+`System.out.println(myVar1);`
+`System.out.println(myVar2);`
+`System.out.println(myVar3);`
+
+# Strings
+The String data type is used to store a sequence of characters (text). String values must be surrounded by double quotes:
+
+`String greeting = "Hello World";`
+`System.out.println(greeting);`
+
+# Java Non-Primitive Data Types
+
+Non-Primitive Data Types
+Non-primitive data types are called reference types because they refer to objects.
+
+The main difference between primitive and non-primitive data types are:
+
+Primitive types are predefined (already defined) in Java. Non-primitive types are created by the programmer and is not defined by Java (except for String).
+Non-primitive types can be used to call methods to perform certain operations, while primitive types cannot.
+A primitive type has always a value, while non-primitive types can be null.
+A primitive type starts with a lowercase letter, while non-primitive types starts with an uppercase letter.
+Examples of non-primitive types are [Strings](https://www.w3schools.com/java/java_strings.asp), [Arrays](https://www.w3schools.com/java/java_arrays.asp), [Classes, ](https://www.w3schools.com/java/java_classes.asp)[Interface](https://www.w3schools.com/java/java_interface.asp), etc. You will learn more about these in a later chapter.
+
+make a new project but keep the main class and the string
+# Java Type Casting
+Java Type Casting
+Type casting is when you assign a value of one primitive data type to another type.
+
+In Java, there are two types of casting:
+
+Widening Casting (automatically) - converting a smaller type to a larger type size
+byte -> short -> char -> int -> long -> float -> double
+
+Narrowing Casting (manually) - converting a larger type to a smaller size type
+double -> float -> long -> int -> char -> short -> byte
+
+# Widening Casting
+Widening casting is done automatically when passing a smaller size type to a larger size type:
+
+`public class Main {`
+  `public static void main(String[] args) {`
+    `int myInt = 9;`
+    `double myDouble = myInt; // Automatic casting: int to double`
+
+    `System.out.println(myInt);      // Outputs 9`
+    `System.out.println(myDouble);   // Outputs 9.0`
+  `}`
+`}`
+
+# Narrowing Casting
+Narrowing casting must be done manually by placing the type in parentheses in front of the value:
+
+`public class Main {`
+  `public static void main(String[] args) {`
+    `double myDouble = 9.78d;`
+    `int myInt = (int) myDouble; // Manual casting: double to int`
+
+    `System.out.println(myDouble);   // Outputs 9.78`
+    `System.out.println(myInt);      // Outputs 9`
+  `}`
+`}`
